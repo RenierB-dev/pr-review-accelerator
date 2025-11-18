@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-github-border;
+  }
+
+  body {
+    @apply bg-github-bg text-github-text;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-github-accent text-white px-4 py-2 rounded-md hover:bg-blue-600 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-700 text-white px-4 py-2 rounded-md hover:bg-gray-600 transition-colors;
+  }
+
+  .card {
+    @apply bg-gray-800 border border-github-border rounded-lg p-4;
+  }
+
+  .sidebar-container {
+    @apply fixed top-0 right-0 h-full bg-github-bg border-l border-github-border shadow-2xl z-50 overflow-y-auto;
+  }
+
+  .metric-card {
+    @apply bg-gray-800 border border-github-border rounded-lg p-4 hover:border-github-accent transition-colors;
+  }
+
+  .reviewer-card {
+    @apply bg-gray-800 border border-github-border rounded-lg p-3 hover:border-github-accent transition-all cursor-pointer;
+  }
+
+  .loading-spinner {
+    @apply animate-spin rounded-full border-4 border-gray-600 border-t-github-accent;
+  }
+}
